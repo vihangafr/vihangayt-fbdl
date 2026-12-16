@@ -1,0 +1,34 @@
+{
+  "name": "vihangayt-fbdl",
+  "version": "2.0.0",
+  "description": "FaceBook Download Scraper.",
+  "main": "app.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihangafr/vihangayt-fbdl.git"
+  },
+  "keywords": [
+    "Fbdl",
+    "Facebook-downloader",
+    "Facebook",
+    "Fb",
+    "Fb-downloader"
+  ],
+  "author": "Vihanga <contact.vihangax@gmail.com> (https://vihangayt.com)",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vihangafr/vihangayt-fbdl/issues"
+  },
+  "homepage": "https://github.com/vihangafr/vihangayt-fbdl#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "app.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
